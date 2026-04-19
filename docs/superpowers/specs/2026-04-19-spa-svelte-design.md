@@ -115,9 +115,29 @@ For local development:
 npm run dev        # Vite dev server with HMR, proxies /api/* to Express on :5000
 ```
 
+## Unit Testing
+
+Tests live in `tests/frontend/` (alongside the existing `tests/EdgeLogs/`). The test runner is **Vitest** (bundled with Vite — no extra tooling needed).
+
+**What is tested:**
+
+| Test file | Covers |
+|---|---|
+| `tests/frontend/parser.test.js` | Log parsing logic in `lib/parser.js` — field extraction, UTC→local conversion, deduplication, enrichment |
+| `tests/frontend/stores.test.js` | `logData` store initial state, error state, reset behaviour |
+
+**What is not tested:** Svelte components (UI rendering) — those require a browser environment and are out of scope for this migration.
+
+Run tests:
+```bash
+cd frontend
+npm run test        # vitest (watch mode)
+npm run test:run    # vitest --run (single pass, CI-friendly)
+```
+
 ## Out of Scope
 
-- Unit tests (parser.js is structured to be testable later)
+- Svelte component rendering tests
 - SSR / SvelteKit
 - Any changes to server.js or config.json
 - UI redesign (visual appearance is preserved)
