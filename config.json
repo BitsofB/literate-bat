@@ -1,0 +1,125 @@
+{
+  "port": 5000,
+  "logStorageDir": "",
+  "kvOpcMaxDays": 3,
+
+  "credentials": {
+    "10.162.0.133": { "username": "edge", "password": "pass1" },
+    "10.162.0.134": { "username": "edge", "password": "pass2" },
+    "10.162.0.135": { "username": "edge", "password": "pass3" },
+    "10.162.0.136": { "username": "edge", "password": "pass4" },
+    "10.162.0.137": { "username": "edge", "password": "pass5" },
+    "10.162.0.138": { "username": "edge", "password": "pass6" }
+  },
+
+  "equipment": {
+    "KE1": {
+      "label": "KE1",
+      "group": "Coating",
+      "ip": "10.162.0.133",
+      "port": 47777,
+      "logPath": "/data/docker-mount/ksmcplc01/log",
+      "filePrefix": "edge1ksmcplc01",
+      "largeData": false
+    },
+    "KE2": {
+      "label": "KE2",
+      "group": "Coating",
+      "ip": "10.162.0.133",
+      "port": 47777,
+      "logPath": "/data/docker-mount/ksmcplc02/log",
+      "filePrefix": "edge1ksmcplc02",
+      "largeData": false
+    },
+    "KA1_MC": {
+      "label": "KA1 MC",
+      "group": "Stack & Bake",
+      "ip": "10.162.0.134",
+      "port": 47777,
+      "logPath": "/data/docker-mount/ksmcplc01/log",
+      "filePrefix": "edge1ksmcplc01",
+      "largeData": false
+    },
+    "KA1_OPC": {
+      "label": "KA1 OPC",
+      "group": "Stack & Bake",
+      "ip": "10.162.0.134",
+      "port": 47777,
+      "logPath": "/data/docker-mount/ksopcplc01/log",
+      "filePrefix": "edge1ksopcplc01",
+      "largeData": false
+    },
+    "KA2_MC": {
+      "label": "KA2 MC",
+      "group": "Stack & Bake",
+      "ip": "10.162.0.135",
+      "port": 47777,
+      "logPath": "/data/docker-mount/ksmcplc01/log",
+      "filePrefix": "edge1ksmcplc01",
+      "largeData": false
+    },
+    "KA2_OPC": {
+      "label": "KA2 OPC",
+      "group": "Stack & Bake",
+      "ip": "10.162.0.135",
+      "port": 47777,
+      "logPath": "/data/docker-mount/ksopcplc01/log",
+      "filePrefix": "edge1ksopcplc01",
+      "largeData": false
+    },
+    "KA3_MC": {
+      "label": "KA3 MC",
+      "group": "Stack & Bake",
+      "ip": "10.162.0.136",
+      "port": 47777,
+      "logPath": "/data/docker-mount/ksmcplc01/log",
+      "filePrefix": "edge1ksmcplc01",
+      "largeData": false
+    },
+    "KA3_OPC": {
+      "label": "KA3 OPC",
+      "group": "Stack & Bake",
+      "ip": "10.162.0.136",
+      "port": 47777,
+      "logPath": "/data/docker-mount/ksopcplc01/log",
+      "filePrefix": "edge1ksopcplc01",
+      "largeData": false
+    },
+    "KA4_MC": {
+      "label": "KA4 MC",
+      "group": "Stack & Bake",
+      "ip": "10.162.0.137",
+      "port": 47777,
+      "logPath": "/data/docker-mount/ksmcplc01/log",
+      "filePrefix": "edge1ksmcplc01",
+      "largeData": false
+    },
+    "KA4_OPC": {
+      "label": "KA4 OPC",
+      "group": "Stack & Bake",
+      "ip": "10.162.0.137",
+      "port": 47777,
+      "logPath": "/data/docker-mount/ksopcplc01/log",
+      "filePrefix": "edge1ksopcplc01",
+      "largeData": false
+    },
+    "KV_MC": {
+      "label": "KV MC",
+      "group": "Slitting",
+      "ip": "10.162.0.138",
+      "port": 47777,
+      "logPath": "/data/docker-mount/ksmcplc01/log",
+      "filePrefix": "edge1ksmcplc01",
+      "largeData": false
+    },
+    "KV_OPC": {
+      "label": "KV OPC",
+      "group": "Slitting",
+      "ip": "10.162.0.138",
+      "port": 47777,
+      "logPath": "/data/docker-mount/ksopcplc01/log",
+      "filePrefix": "edge1ksopcplc01",
+      "largeData": true
+    }
+  }
+}
